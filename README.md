@@ -4,6 +4,8 @@ Fast Windows tray access for [Cloak CLI](https://github.com/jonathangjertsen/clo
 
 `cloak-ahk-gui` keeps Cloak as the source of truth for account management while making the frequent part of the workflow, reading and copying OTP codes, quick and keyboard-friendly. Add or edit secrets with the CLI when needed; use the tray popup for day-to-day authentication.
 
+![Preview](./preview.png)
+
 ## Highlights
 
 - Instant tray popup for `cloak list`
